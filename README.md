@@ -4,13 +4,16 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/strengths-dark.svg"><img src="assets/strengths-light.svg" width="100%" alt="Strengths — 顧客の中に入り込み、一つの依頼から任される範囲を広げる：人材サービス企業では最初の打ち合わせから約3か月で導入が決まり、いまは主要6サービスのうち3つの開発を担当。ジョージアでは、ホームページ制作の1件から事業者のITを一手に担う立場に。案件が増えてからは自分でチームを作り、PMとして4〜5件を並行して進めています。 / 相手の事情を聞いて要件を決め、本番運用まで作り切る：適性検査では、経営者がなぜ外部の検査から切り替えたいのか、結果を何にどう使うのかを聞き取って要件にまとめ、心理学や交流分析の知識をもとに設問と採点を自分で設計。開発はClaude CodeやCursorを使ったAI駆動開発で進め、ソクトケは一人で着手から4か月でWeb版とiOS版を公開しました。 / 事業の数字で判断し、技術を手段として選ぶ：共同代表として集客を担い、広告のコピーとクリエイティブを探って獲得費用（CPA）を約8,000円から約4,600円に。ソクトケでも、解答の約8割がiOS版からだと分かってからiOS版を優先するなど、作るものを数字で決めています。"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img src="assets/projects-light.svg" width="100%" alt="Projects — LINE適性検査（2026.05–）：外部の検査を置き換える自社独自の検査。設問・採点・結果の見せ方まで自分で設計し、ITに慣れていない方もLINEの中で迷わず終えられる作りに。OEMで3社に展開。 / 定着支援システム（2025.12–）：派遣スタッフの相談にLINEのAIが答え、離職の兆しやハラスメントにつながる言葉を管理者にSlackで通知。約8本の定期処理を含む約1.1万行を本番運用。 / 法人向けLINE×AI（RAG）（2025.11–2026.07）：マニュアルや資料から根拠とともに答えるAIをLINE／LINE WORKS上に開発。4つの職場と動物病院2件に導入し、設定は担当者が自分で直せる形で引き渡し。 / ソクトケ（自社サービス）（2026.04–）：行政書士試験の一問一答アプリ。企画・開発・サブスク販売・広告集客・運用まで一人で担当。○×問題4,000問以上、登録者約250名。 / Claude Code 企業研修（2026.09–12）：非エンジニアの社員13名向け、全4回・約3か月の研修で講師補助。一人ひとりの業務への組み込みを横について支援し、受講企業から継続の依頼。 / 業務自動化・AIチャットボット（2025.04–2026.01）：ジョージアの事業者のオフィスで唯一のエンジニアとしてIT全般を担当。リスト取得の自動化、UiPathによるRPA、専門家向けAIチャットボットを10体以上。"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-head-dark.svg"><img src="assets/projects-head-light.svg" width="100%" alt="Projects — 主な仕事"></picture>
+<a href="#hr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-1-dark.svg"><img src="assets/tile-1-light.svg" width="50%" alt="LINE適性検査（2026.05–）：外部の検査を置き換える自社独自の検査。設問・採点・結果の見せ方まで自分で設計し、ITに慣れていない方もLINEの中で迷わず終えられる作りに。OEMで3社に展開。"></picture></a><a href="#hr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-2-dark.svg"><img src="assets/tile-2-light.svg" width="50%" alt="定着支援システム（2025.12–）：派遣スタッフの相談にLINEのAIが答え、離職の兆しやハラスメントにつながる言葉を管理者にSlackで通知。約8本の定期処理を含む約1.1万行を本番運用。"></picture></a>
+<a href="#rag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-3-dark.svg"><img src="assets/tile-3-light.svg" width="50%" alt="法人向けLINE×AI（RAG）（2025.11–2026.07）：マニュアルや資料から根拠とともに答えるAIをLINE／LINE WORKS上に開発。4つの職場と動物病院2件に導入し、設定は担当者が自分で直せる形で引き渡し。"></picture></a><a href="https://sokutoke.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-4-dark.svg"><img src="assets/tile-4-light.svg" width="50%" alt="ソクトケ（自社サービス）（2026.04–）：行政書士試験の一問一答アプリ。企画・開発・サブスク販売・広告集客・運用まで一人で担当。○×問題4,000問以上、登録者約250名。"></picture></a>
+<a href="#training"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-5-dark.svg"><img src="assets/tile-5-light.svg" width="50%" alt="Claude Code 企業研修（2026.09–12）：非エンジニアの社員13名向け、全4回・約3か月の研修で講師補助。一人ひとりの業務への組み込みを横について支援し、受講企業から継続の依頼。"></picture></a><a href="#auto"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-6-dark.svg"><img src="assets/tile-6-light.svg" width="50%" alt="業務自動化・AIチャットボット（2025.04–2026.01）：ジョージアの事業者のオフィスで唯一のエンジニアとしてIT全般を担当。リスト取得の自動化、UiPathによるRPA、専門家向けAIチャットボットを10体以上。"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img src="assets/timeline-light.svg" width="100%" alt="Timeline — メガバンク系SIer（システムエンジニア（正社員）） 2019.04–2022.06 / フリーランス（ジョージア拠点） 2022.07–2023.08 / 合同会社KIKKAKE（共同代表（2025.05法人化）） 2023.02–2026.01 / フリーランス（日本拠点） 2023.08–現在 / ソフトウェアエンジニア・PM 2025.04–現在 / OrdiSveti LLC（ジョージア）（代表） 2025.08–現在"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" width="100%" alt="Skills — 言語: Python, TypeScript, SQL, C# / VB.NET（前職） / フレームワーク: FastAPI, Next.js, React, React Native (Expo) / クラウド・DB: Google Cloud (Cloud Run・Firestore), AWS, Supabase (PostgreSQL), Vercel / 生成AI: OpenAI API, RAG, プロンプト設計 / AI駆動開発: Claude Code, Cursor / 連携・自動化: LINE Messaging API, Slack API, GAS, n8n, Make, UiPath / デザイン: Figma / 語学: 英語（海外拠点・ベンダーとの業務調整） / 資格: 基本情報技術者（2019）, AWS認定 ソリューションアーキテクト – アソシエイト（2021）, AWS認定 デベロッパー – アソシエイト（2021）"></picture>
 
-<details>
+<details open>
 <summary><b>職務経歴の詳細</b></summary>
 
 ### ソフトウェアエンジニア・PM（2025.04–現在）
@@ -19,6 +22,8 @@
 
 人材サービス企業の業務システムを中心に、法人向けLINE×AIプロダクト、ホームページ制作、求人原稿づくりの自動化など、複数の受託案件のPMを担っています。ほかの事業と同時に案件を進めるため、業務委託のメンバーを自分で集めてチームを作り、2名ずつで4〜5件を並行して進める形に切り替えました。実装をメンバーに任せることで、自分は要件定義や顧客との調整に時間を使えるようになり、開発の速度も上がりました。立ち上げ当初、あるメンバーの作業が約束の期限までに進んでいないことにGitHubの履歴から気づき、タスクをすべて引き取って納期に間に合わせたことがあります。それからは、任せる前に一人ひとりの作業の進め方を聞き、Loomの画面録画やクイックミーティングで報告の頻度を上げる進め方に変えました。顧客との打ち合わせで要件を決め、機能ごとに役割を分けて進行を管理し、成果物をレビューしながら、手が足りない所は自分で実装しています。
 
+<a name="hr"></a>
+
 **人材サービス企業の業務システム開発（2025.12–現在）**
 
 採用代行を行う人材サービス企業で、最初の打ち合わせから関わり、3か月ほどで最初の導入が決まりました。その後も担当者と話を重ね、応募者への対応、入社後の定着、人材紹介など、現場ごとの悩みに合わせて担当するサービスを広げ、いまは同社の主要6サービスのうち3つの開発を任されています。
@@ -26,17 +31,25 @@
 - **LINE適性検査** — 同社は外部のサービスを使っていましたが、導入や保守に費用がかかり、自社独自のものを持ちたいと考えていました。何を測りたいか、受ける人にどれだけ時間をかけてもらえるか、結果を採用の判断にどう使うかを聞き取って要件にまとめ、心理学や交流分析の知識をもとに、設問と採点、結果の見せ方まで自分で設計しました。ITに慣れていない方が多いため、LINEの中で迷わず終えられるシンプルな作りにし、それまで返ってこなかった検査が返ってくるようになったと同社から聞いています。2026年5月に提供を始め、OEMとして3社にも導入され、月に1,200件ほど、累計で約9,700名が受検しています
 - **定着支援** — 派遣スタッフの相談にLINEのAIが答え、離職の兆しやハラスメントにつながる言葉を見つけると管理者にSlackで知らせる仕組みを、3社ほどに導入しました。FastAPI・Cloud Run・Firestoreで構成し、日数に応じたメッセージの自動配信や、派遣管理システムのデータとの突き合わせ・退職者の同期など、約8本の定期処理を含む約1.1万行のシステムとして本番で運用しています
 
+<a name="rag"></a>
+
 **法人向けLINE×AIプロダクトの開発・運用（2025.11–2026.07）**
 
 個人向けに作っていたAIチャットボットを、法人の現場向けに作り替えたプロダクトです。動物病院、士業、人材派遣、情報通信の会社などに向けて、LINEやLINE WORKSの上で、マニュアルや資料の中から問い合わせに最も合う答えを根拠とともに返すAI（RAG）を開発し、4つの職場のほか、動物病院2件にも導入しました。現場の担当者に話を聞いて答える範囲や言い回しを調整し、マニュアルや設定は担当者が自分で見て直せる形にして引き渡しました。
+
+<a name="soku"></a>
 
 **個人開発「[ソクトケ](https://sokutoke.com)」（2026.04–現在）**
 
 行政書士試験の一問一答アプリを、2026年4月に一人で作り始め、7月にWeb版、8月にiOS版を公開しました。企画・開発から、サブスク型の有料プランでの販売、広告による集客、運用までを一人で担い、現在の登録者は約250名です。開発はClaude CodeとCursorを使ったAI駆動開発で進め、○×問題を4,000問以上そろえました。リリース後は、問い合わせに届く声と利用データの数字の両方から、次に手を入れる所を決めています。「共有の画面が出るのが遅い」という声には応答時間を実測して原因を突き止め、処理を行う場所を国内に切り替えました。解答の約8割がiOS版からだと分かってからiOS版の改善を優先し、新しく追加した問題が本来の約5分の1しか出題されていないことを見つけて直しました。
 
+<a name="training"></a>
+
 **Claude Code の企業研修（2026.09–12）**
 
 施術や顧客対応、マーケティング、デザインなどを担う非エンジニアの社員の方々に向けた、Claude Codeを実務で使いこなすための研修に、講師の補助として加わりました（全4回・約3か月、受講者13名）。受講者一人ひとりの横について、その人の実務にClaude Codeをどう組み込むかを一緒に考え、詰まった所をその場で解決しました。AIに任せる仕事と人が担う仕事の線引きについても受講者と話し合い、受講企業からは研修を続けてほしいという依頼をいただきました。
+
+<a name="auto"></a>
 
 **業務自動化・システム開発（2025.04–2026.01）**
 
@@ -83,5 +96,4 @@ After owning a corporate remittance service from design through operations at a 
 - **Systems integrator (2019–2022)** — Cut an expected three-month delay to one on a core-banking rollout in Singapore; migrated legacy COBOL systems; cut operating costs by $1,350 a year with automated alerting on AWS.
 
 </details>
-
 
