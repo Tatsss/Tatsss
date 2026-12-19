@@ -1,100 +1,87 @@
-# Tatsuya Okuda
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Tatsuya Okuda（奥田 達也）— Software Engineer / PM。顧客の現場で課題を見つけ、生成AIで作り、定着させる。モットー：変化を楽しめ。日々、先駆者たれ。"></picture>
 
-**導入を決めるのは経営者、毎日使うのは現場の人。現場に「入ってよかった」と思われるシステムを、無理のないコストで作る。**
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/impact-dark.svg"><img src="assets/impact-light.svg" width="100%" alt="Impact — 約9,700名 LINE適性検査の累計受検者（同社とOEM先3社・月約1,200件） / 3 / 6 人材サービス企業の主要サービス（うち3つの開発を担当） / 4〜5件 PMとして並行推進（業務委託のチームを自ら立ち上げ） / ¥4,600 広告の獲得費用（CPA）（約8,000円から改善（目標5,000円）） / 4か月 着手からWeb・iOS公開（ソクトケ・登録者約250名） / 13名 Claude Code企業研修（非エンジニア向け・講師補助）"></picture>
 
-メガバンク系SIerのエンジニアとしてキャリアを始め、デザイン、教育、事業運営まで自分の手で経験してきました。課題の聞き取りから設計・実装・運用、導入後の定着、そして新規事業開発まで。いまは、取引先の業務システムの開発を続けながら、そこで作ったツールを自社サービスとして展開する準備を進め、並行して自分のプロダクトの保守と新機能の開発を行っています。
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/strengths-dark.svg"><img src="assets/strengths-light.svg" width="100%" alt="Strengths — 顧客の中に入り込み、一つの依頼から任される範囲を広げる：人材サービス企業では最初の打ち合わせから約3か月で導入が決まり、いまは主要6サービスのうち3つの開発を担当。ジョージアでは、ホームページ制作の1件から事業者のITを一手に担う立場に。案件が増えてからは自分でチームを作り、PMとして4〜5件を並行して進めています。 / 相手の事情を聞いて要件を決め、本番運用まで作り切る：適性検査では、経営者がなぜ外部の検査から切り替えたいのか、結果を何にどう使うのかを聞き取って要件にまとめ、心理学や交流分析の知識をもとに設問と採点を自分で設計。開発はClaude CodeやCursorを使ったAI駆動開発で進め、ソクトケは一人で着手から4か月でWeb版とiOS版を公開しました。 / 事業の数字で判断し、技術を手段として選ぶ：共同代表として集客を担い、広告のコピーとクリエイティブを探って獲得費用（CPA）を約8,000円から約4,600円に。ソクトケでも、解答の約8割がiOS版からだと分かってからiOS版を優先するなど、作るものを数字で決めています。"></picture>
 
-## Highlights
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img src="assets/projects-light.svg" width="100%" alt="Projects — LINE適性検査（2026.05–）：外部の検査を置き換える自社独自の検査。設問・採点・結果の見せ方まで自分で設計し、ITに慣れていない方もLINEの中で迷わず終えられる作りに。OEMで3社に展開。 / 定着支援システム（2025.12–）：派遣スタッフの相談にLINEのAIが答え、離職の兆しやハラスメントにつながる言葉を管理者にSlackで通知。約8本の定期処理を含む約1.1万行を本番運用。 / 法人向けLINE×AI（RAG）（2025.11–2026.07）：マニュアルや資料から根拠とともに答えるAIをLINE／LINE WORKS上に開発。4つの職場と動物病院2件に導入し、設定は担当者が自分で直せる形で引き渡し。 / ソクトケ（自社サービス）（2026.04–）：行政書士試験の一問一答アプリ。企画・開発・サブスク販売・広告集客・運用まで一人で担当。○×問題4,000問以上、登録者約250名。 / Claude Code 企業研修（2026.09–12）：非エンジニアの社員13名向け、全4回・約3か月の研修で講師補助。一人ひとりの業務への組み込みを横について支援し、受講企業から継続の依頼。 / 業務自動化・AIチャットボット（2025.04–2026.01）：ジョージアの事業者のオフィスで唯一のエンジニアとしてIT全般を担当。リスト取得の自動化、UiPathによるRPA、専門家向けAIチャットボットを10体以上。"></picture>
 
-- **1件のLINE bot案件から、6つの業務システムへ** — 採用・人材サービス企業の業務を、ディレクター兼エンジニアとして現場ごとにシステム化
-- **1つの適性検査を3社へ、1つのAI応答基盤を4つの現場へ** — 個別の開発で終わらせず、展開できる形に設計
-- **非エンジニアが自分で中身を確認できる形に** — 設定やデータを現場が触れる場所に置き、担当者が自分で見て直せる状態で引き渡す
-- **自社プロダクト** — ソクトケ（行政書士試験の対策アプリ／Web・iOSで公開、Android版を開発中）、Gosai（iOSアプリ）
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img src="assets/timeline-light.svg" width="100%" alt="Timeline — メガバンク系SIer（システムエンジニア（正社員）） 2019.04–2022.06 / フリーランス（ジョージア拠点） 2022.07–2023.08 / 合同会社KIKKAKE（共同代表（2025.05法人化）） 2023.02–2026.01 / フリーランス（日本拠点） 2023.08–現在 / ソフトウェアエンジニア・PM 2025.04–現在 / OrdiSveti LLC（ジョージア）（代表） 2025.08–現在"></picture>
 
-## How I work
-
-- 導入を決めるのは経営層でも、実際に使うのは現場の社員です。両方から話を聞いてから設計します
-- AIが出てきて、たいていのものは作れるようになりました。だからこそ、作れることと必要なことは別だと考えています。「これがかっこいい」「便利そう」と自分が思う機能を足すのではなく、相手が本当に必要としているものだけを残します
-- 足すより、減らすほうが効く場面は多いです。機能を増やす前に、やめられる作業がないかを先に考えます
-- 何を作るか・作らないかの判断は、現場が使い続けているかどうかを、１つの基準にしています
-
-## Career
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" width="100%" alt="Skills — 言語: Python, TypeScript, SQL, C# / VB.NET（前職） / フレームワーク: FastAPI, Next.js, React, React Native (Expo) / クラウド・DB: Google Cloud (Cloud Run・Firestore), AWS, Supabase (PostgreSQL), Vercel / 生成AI: OpenAI API, RAG, プロンプト設計 / AI駆動開発: Claude Code, Cursor / 連携・自動化: LINE Messaging API, Slack API, GAS, n8n, Make, UiPath / デザイン: Figma / 語学: 英語（海外拠点・ベンダーとの業務調整） / 資格: 基本情報技術者（2019）, AWS認定 ソリューションアーキテクト – アソシエイト（2021）, AWS認定 デベロッパー – アソシエイト（2021）"></picture>
 
 <details>
-<summary><b>個人事業主/法人（2022–）</b> — エンジニア／ディレクター、動画編集スクール経営、ジョージアでの会社運営、デザイン・講師・コーチング</summary>
+<summary><b>職務経歴の詳細</b></summary>
 
-**エンジニア／ディレクター（2025–）**
+### ソフトウェアエンジニア・PM（2025.04–現在）
 
-採用・人材サービス企業との仕事は、LINE bot 1本の相談から始まりました。作って終わりにせず、現場の担当者が使う様子を見て次の課題を拾い、提案し、また作る。その繰り返しで、いまは適性検査からAI面接まで、6つの業務システムを並行して担当しています。肩書きはエンジニアですが、実際にやっているのは「経営が欲しいもの」と「現場が使えるもの」の間を埋める仕事です。
+**受託開発のPM（2025.12–現在）**
 
-- **適性検査** — LINEで完結する適性検査。人材サービス企業3社にOEM展開
-- **定着支援** — 入社後の定着をLINEとAIで支えるツール
-- **人材紹介の業務支援** — 紹介コーディネーター向けのLINEツール
-- **書類の自動転記** — 履歴書・職務経歴書を読み取り、スキルシートへ転記（Google Apps Script）
-- **AI応答基盤** — LINE／LINE WORKS上のAI応答を、コールセンターと総務部門に導入。同じ基盤を動物病院2院にも展開
-- **求人媒体のデータ連携** — 求人・応募情報の収集とリスト化を自動化
-- **AI面接サービス** — 開発中
+人材サービス企業の業務システムを中心に、法人向けLINE×AIプロダクト、ホームページ制作、求人原稿づくりの自動化など、複数の受託案件のPMを担っています。ほかの事業と同時に案件を進めるため、業務委託のメンバーを自分で集めてチームを作り、2名ずつで4〜5件を並行して進める形に切り替えました。実装をメンバーに任せることで、自分は要件定義や顧客との調整に時間を使えるようになり、開発の速度も上がりました。立ち上げ当初、あるメンバーの作業が約束の期限までに進んでいないことにGitHubの履歴から気づき、タスクをすべて引き取って納期に間に合わせたことがあります。それからは、任せる前に一人ひとりの作業の進め方を聞き、Loomの画面録画やクイックミーティングで報告の頻度を上げる進め方に変えました。顧客との打ち合わせで要件を決め、機能ごとに役割を分けて進行を管理し、成果物をレビューしながら、手が足りない所は自分で実装しています。
 
-そのほか、専門家や個人オーナー向けのAIチャットボット基盤で10体以上を構築・運用。UiPath／PlaywrightによるRPA、Instagramのリスト自動取得なども担当。
+**人材サービス企業の業務システム開発（2025.12–現在）**
 
-**動画編集スクール経営（2022–2026）**
+採用代行を行う人材サービス企業で、最初の打ち合わせから関わり、3か月ほどで最初の導入が決まりました。その後も担当者と話を重ね、応募者への対応、入社後の定着、人材紹介など、現場ごとの悩みに合わせて担当するサービスを広げ、いまは同社の主要6サービスのうち3つの開発を任されています。
 
-立ち上げから4年間運営。広告を出して受講者を集め、SNSで発信し、教材と講座のデザインを作り、月末には帳簿を締める。受講者の手が止まりそうなときは、コーチとして面談。事業には、伸ばす局面と守る局面があります。様々な新規事業に手をつけるのも1つの戦略ですが、無理に広げず、続けられる形を守ることが次の成長につながると知ったのは、この4年間です。集客にいくらかかり、人が続けるには何が要り、最後に何が残るのか。経営を数字で見る目は、ここで身につきました。
+- **LINE適性検査** — 同社は外部のサービスを使っていましたが、導入や保守に費用がかかり、自社独自のものを持ちたいと考えていました。何を測りたいか、受ける人にどれだけ時間をかけてもらえるか、結果を採用の判断にどう使うかを聞き取って要件にまとめ、心理学や交流分析の知識をもとに、設問と採点、結果の見せ方まで自分で設計しました。ITに慣れていない方が多いため、LINEの中で迷わず終えられるシンプルな作りにし、それまで返ってこなかった検査が返ってくるようになったと同社から聞いています。2026年5月に提供を始め、OEMとして3社にも導入され、月に1,200件ほど、累計で約9,700名が受検しています
+- **定着支援** — 派遣スタッフの相談にLINEのAIが答え、離職の兆しやハラスメントにつながる言葉を見つけると管理者にSlackで知らせる仕組みを、3社ほどに導入しました。FastAPI・Cloud Run・Firestoreで構成し、日数に応じたメッセージの自動配信や、派遣管理システムのデータとの突き合わせ・退職者の同期など、約8本の定期処理を含む約1.1万行のシステムとして本番で運用しています
 
-**ジョージアでの会社運営（2025–）**
+**法人向けLINE×AIプロダクトの開発・運用（2025.11–2026.07）**
 
-日本の個人・法人がジョージアで銀行口座を開き、会社を設立するまでを支援する会社を、自分1人で運営しています（現地メンバー1名）。銀行や登記の要件を読み解き、必要書類をそろえ、面談では通訳として同席します。相手は海外の銀行、依頼主は日本の顧客、自分は時差のある場所から動く。この環境で、要件を正確に聞き取り、手続きを止めずに進める力が鍛えられました。
+個人向けに作っていたAIチャットボットを、法人の現場向けに作り替えたプロダクトです。動物病院、士業、人材派遣、情報通信の会社などに向けて、LINEやLINE WORKSの上で、マニュアルや資料の中から問い合わせに最も合う答えを根拠とともに返すAI（RAG）を開発し、4つの職場のほか、動物病院2件にも導入しました。現場の担当者に話を聞いて答える範囲や言い回しを調整し、マニュアルや設定は担当者が自分で見て直せる形にして引き渡しました。
 
-**Web／UIデザイン（2023）**
+**個人開発「[ソクトケ](https://sokutoke.com)」（2026.04–現在）**
 
-LPやWebサイトを、デザインから実装（ノーコード）まで一人で担当。クライアントが言葉にしていない意図を聞き出してから手を動かす、というやり方はここで身につけました。チームではFigmaのコンポーネント・配色・書体を標準化し、誰が作っても揃う制作体制を整えました。
+行政書士試験の一問一答アプリを、2026年4月に一人で作り始め、7月にWeb版、8月にiOS版を公開しました。企画・開発から、サブスク型の有料プランでの販売、広告による集客、運用までを一人で担い、現在の登録者は約250名です。開発はClaude CodeとCursorを使ったAI駆動開発で進め、○×問題を4,000問以上そろえました。リリース後は、問い合わせに届く声と利用データの数字の両方から、次に手を入れる所を決めています。「共有の画面が出るのが遅い」という声には応答時間を実測して原因を突き止め、処理を行う場所を国内に切り替えました。解答の約8割がiOS版からだと分かってからiOS版の改善を優先し、新しく追加した問題が本来の約5分の1しか出題されていないことを見つけて直しました。
 
-**デザインツール講座の講師（2023）**
+**Claude Code の企業研修（2026.09–12）**
 
-海外で働くことを目指す社会人向けのワークショップで、グラフィックデザイン／Figma／STUDIOの講座を5期担当。初めてツールに触る人がどこで手を止めるかを、毎期見てきました。
+施術や顧客対応、マーケティング、デザインなどを担う非エンジニアの社員の方々に向けた、Claude Codeを実務で使いこなすための研修に、講師の補助として加わりました（全4回・約3か月、受講者13名）。受講者一人ひとりの横について、その人の実務にClaude Codeをどう組み込むかを一緒に考え、詰まった所をその場で解決しました。AIに任せる仕事と人が担う仕事の線引きについても受講者と話し合い、受講企業からは研修を続けてほしいという依頼をいただきました。
 
-**ライフコーチング**
+**業務自動化・システム開発（2025.04–2026.01）**
 
-「正解のない社会を生きる、何者にもなれないあなたへ」。自分自身の迷いを解くために続けてきた自分との対話を、9章・106の問いかけに体系化し、7〜9週間の伴走型プログラムとしてのサービスを提供していました。目指しているのは、誰もが自分の強みを発揮して動ける「共業の輪」が広がる社会。人が口にする希望と、本当に求めているものは、たいてい違います。それを対話の中で見つける訓練は、いま要件を聞き取る仕事にそのまま活きています。上級心理カウンセラー（JADP認定）。
+ホームページの制作をきっかけに、ジョージアに拠点を置く事業者とつながり、2025年7月からは現地のオフィスに入って、唯一のエンジニアとしてITに関わることをすべて引き受けました。InstagramやYouTubeのリスト取得の自動化、UiPathによるRPA、新しく立ち上げるサービスの裏側の開発に加え、分野の違う専門家や個人オーナー向けのAIチャットボットを10体以上作りました。
+
+### OrdiSveti LLC（ジョージア）代表（2025.08–現在）
+
+日本の個人・法人がジョージアで会社を設立し、銀行口座を開くまでを支援する会社を立ち上げ、代表を務めています。現地の弁護士やパートナーと組み、銀行や登記の要件を読み解いて必要書類をそろえ、面談には通訳として同席してきました。日本側の公証役場での手続きやアポスティーユの取得も、流れを一つずつ説明し、当日は依頼者とオンラインでつないで支えてきました。
+
+### 合同会社KIKKAKE 共同代表（2023.02–2026.01）
+
+- **事業の形を、小さく試しながら決めていく** — YouTubeの広告収益から始め、動画編集やデザインの受託、動画編集スクールへと広げ、誰にどの商品を届けるかを小さく試しては変えてきました。見込みのお客様や受講生に何度も話を聞いて一次情報を集め、小さく始めて反応を確かめてから広げる順番を守りました
+- **数字で集客を磨く** — クリック率2%以上、申込み率5%以上、CPA5,000円以下という目標を置き、受講生へのヒアリングで分かった悩みをMeta広告のコピーとクリエイティブに落とし込み、A/Bテストを重ねて、CPAを約8,000円から約4,600円まで下げました
+- **共同代表として、会社を自分事として背負う** — 経理、マーケティング、広告、デザイン、受講生の導線づくり、業務の効率化まで事業の裏側を一手に引き受けました。2025年5月の法人化も、2026年1月の解散の手続きも、自分たちで判断し行っています
+
+### デザイナー・講師・コーチ（2023.01–2024）
+
+- **Web／LP／UIデザイン** — 要件の聞き取りから実装まで一人で担当。チームでの制作では、Figmaのコンポーネントや色・書体を標準化し、誰が作っても品質がそろう体制を整えました
+- **デザイン講座の講師** — 海外で働くことを目指す社会人向けに、グラフィックデザイン、Figma、STUDIOの講座を5期担当しました
+- **自己発見・自己対話の伴走プログラム** — プログラムを設計し、一人ひとりと面談を重ねながら提供しました。ここで学んだ心理学や交流分析の知識は、適性検査の設問の設計にも生かしています
+
+### メガバンク系SIer（2019.04–2022.06）
+
+- **海外銀行システムの導入（2021.12–2022.06）** — シンガポール拠点への銀行勘定システムの導入で、シンガポールのベンダー、ニューヨークの運用担当、日本の開発チームの間に立ち、英語でやり取りしながら案件を回しました。全員のタスクと期限を一覧にして見える化することを自分から提案して進め、3か月と見込まれていた遅延を1か月に縮めました
+- **公的機関のシステム開発（2020.09–2021.11）** — COBOLで書かれた旧システムを読み解き、現新比較で新しいシステムへ移しました。詳しい人を招いた勉強会を自分から開き、チームの誰もが扱える状態にしました
+- **法人向け送金サービスの開発（2019.08–2020.12）** — 基本設計から運用・保守まで全工程を担当し、第1期から第3期までの開発を遅れなく進めました。AWSでシステム基盤を作り、障害を自動で検知して知らせる仕組みを組み込んで、運用コストを年間1,350ドル減らしました
 
 </details>
-
-<details>
-<summary><b>メガバンク系SIer（2019–2022）</b> — システムエンジニア（新卒採用を兼務）</summary>
-
-- **法人向け送金Webサービス** — 基本設計から開発・テスト・リリース、運用保守までの全工程を担当。アジャイル開発で、第1フェーズから第3フェーズまでを遅延なくリリースしました
-- **インフラと運用の設計** — AWS上でインフラを構築。障害を起こさない構成に加え、異常を自動で検知して通知する仕組みを組み込み、運用の手間とコストを削減しました
-- **レガシー資産の現行化** — 旧システムのCOBOLを読み解き、新システムへ作り替え。有識者を巻き込んだ勉強会を主導し、チーム全体の実装力を底上げしました
-- **海外銀行パッケージの導入（シンガポール）** — 上海・ムンバイ・シンガポールの協力会社と進める案件。関係者が多くスケジュールが崩れていた状況で、各メンバーのタスクを可視化する進め方を主導し、3か月の遅延を1か月に圧縮しました
-- **海外大学からの新卒採用（3年間）** — エンジニア業務と兼務で、短期インターンのプログラムを設計・実施し、終了後の評価までを担当。担当インターンからの採用を1名から3名に増やしました
-
-</details>
-
-## Stack
-
-- **言語** — Python · JavaScript / Google Apps Script · Swift (SwiftUI) · C# / .NET · SQL (PostgreSQL) · COBOL（読解・移行）
-- **AI・自動化** — Claude Code · OpenAI API · Playwright · UiPath
-- **プラットフォーム** — LINE Messaging API / LINE WORKS API · Google Cloud · AWS · Supabase · Vercel · WordPress
-- **開発管理** — Git / GitHub · Subversion · Redmine
-- **デザイン** — Figma · STUDIO · Photoshop · Illustrator · Premiere Pro
-
----
 
 <details>
 <summary><b>English</b></summary>
 
-Executives decide which systems to buy; the people who use them every day are the staff on the floor. I build business tools that the frontline is actually glad to have, at a cost the business can carry.
+**I find problems on the client's floor, build with generative AI, and make the result stick.**
 
-AI has made it easy to build almost anything, which makes restraint the real skill. Engineers often ship what they personally find elegant. I would rather listen first, remove what nobody needs, and keep only what earns its place.
+After owning a corporate remittance service from design through operations at a megabank-group systems integrator, I have worked since 2025 as a software engineer and PM, from requirements to production.
 
-Engineering. My work with a recruiting-services company began with a single LINE bot. Instead of handing it over and leaving, I watched how the staff used it, found the next problem, proposed a fix, and built again. That loop has grown into six business systems — an aptitude-test product now licensed to three companies, a response engine running across four workplaces, an AI interview service in development. My title is engineer; the actual job is closing the gap between what management wants and what the frontline can use.
-
-Running businesses. From 2022 to 2026 I co-founded and ran a video-editing school. We did everything ourselves: ad campaigns, social media, course design, coaching students who were about to give up, and closing the books at month end. A business has seasons for growing and seasons for holding; those four years taught me that protecting what works, rather than expanding at any cost, is often what makes the next step possible — and that a business has to be read in numbers: what a customer costs, what keeps people going, what is actually left at the end. Since 2025 I have also run a company in Georgia that helps Japanese clients open bank accounts and set up companies there: reading bank and registry requirements, preparing documents, and interpreting in meetings across languages and time zones.
-
-Design, teaching, coaching. I worked as a UI designer, taking landing pages and websites from design through no-code implementation, and standardized Figma components so a team could produce consistent work. I taught design-tool courses to five cohorts of adults preparing to work abroad, watching each time where beginners get stuck. And I designed and ran IGNITE, a self-discovery program for people who feel they have not yet become anyone in a world with no right answers: 106 questions across nine chapters, seven to nine weeks, with a session after each chapter to trace a person's history, strengths, and values toward work that connects to their own vision. It was practice in hearing the difference between what people say they want and what they actually need — the same skill I use when gathering requirements today. Certified senior psychological counselor (JADP).
-
-Before that. I started as an engineer at a megabank-group systems integrator (2019–2022). I designed, built, and operated a corporate remittance web service end to end, built its AWS infrastructure with automated alerting, and rewrote legacy COBOL logic into the new system while running study sessions to bring the team along. On a core-banking package rollout in Singapore, with partners in Shanghai and Mumbai, I introduced task-level visibility and cut a three-month delay to one. Alongside engineering, I helped recruit graduates from overseas universities, designing and running an internship program for three years.
-
-Today I build with Claude Code and own the decisions about what to build and what to leave out. B.A. in Business Management, Asia Pacific University (Malaysia). I work in Japanese and English.
+- **Recruiting-services client (2025–)** — The first system was adopted about three months after our first meeting; I now develop three of the company's six main services. A LINE-based aptitude test I designed and built (questions and scoring included) is used by the company and three OEM licensees: about 1,200 tests a month, roughly 9,700 candidates in total. A retention-support system answers temp staff on LINE and alerts managers on Slack: about 11,000 lines of FastAPI / Cloud Run / Firestore code in production.
+- **PM (2025–)** — I recruited a team of contractors and run four to five client projects in parallel.
+- **LINE × AI product (2025–2026)** — A RAG answer engine on LINE / LINE WORKS, deployed at four workplaces and two veterinary clinics.
+- **Sokutoke (2026–)** — A quiz app for the administrative-scrivener exam, built alone and shipped on web and iOS within four months; 4,000+ questions, about 250 users.
+- **Claude Code training (2026)** — Assisted on a four-session program for 13 non-engineer employees; the client asked to continue it.
+- **Co-representative, KIKKAKE (2023–2026)** — Ran the back office, marketing and ads of a video-editing school and production business; cut cost per acquisition from about ¥8,000 to about ¥4,600.
+- **Representative, OrdiSveti LLC (2025–)** — Helps Japanese clients set up companies and bank accounts in Georgia.
+- **Systems integrator (2019–2022)** — Cut an expected three-month delay to one on a core-banking rollout in Singapore; migrated legacy COBOL systems; cut operating costs by $1,350 a year with automated alerting on AWS.
 
 </details>
+
+
