@@ -14,12 +14,11 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-3-1-dark.svg"><img src="assets/tile-3-1-light.svg" width="50%" alt="事業の形を、小さく試して決める（KIKKAKE 2023.02–2026.01）：YouTubeの広告収益から受託、動画編集スクールへ。誰に何を届けるかを小さく試しては変え、見込み客や受講生から集めた一次情報をもとに、反応を確かめてから広げました。"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-3-2-dark.svg"><img src="assets/tile-3-2-light.svg" width="50%" alt="数字で集客を磨く（KIKKAKE）：クリック率・申込み率・CPAの目標を置き、ヒアリングで分かった悩みをMeta広告のコピーとクリエイティブに落とし込んでA/Bテスト。CPAを約8,000円から約4,600円に。"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-3-3-dark.svg"><img src="assets/tile-3-3-light.svg" width="50%" alt="共同代表として、会社を背負う（KIKKAKE）：経理・マーケティング・広告・デザイン・受講生の導線づくりを一手に担当。法人化も解散の手続きも自分たちで判断し、結果まで引き受けました。"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-3-4-dark.svg"><img src="assets/tile-3-4-light.svg" width="50%" alt="OrdiSveti LLC 代表（2025.08–）：日本の個人・法人がジョージアで会社を設立し、銀行口座を開くまでを支援。銀行や登記の要件を読み解いて書類をそろえ、面談には通訳として同席。"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img src="assets/timeline-light.svg" width="100%" alt="Timeline — メガバンク系SIer（システムエンジニア（正社員）） 2019.04–2022.06 / フリーランス（ジョージア拠点） 2022.07–2023.08 / 合同会社KIKKAKE（共同代表（2025.05法人化）） 2023.02–2026.01 / フリーランス（日本拠点） 2023.08–現在 / ソフトウェアエンジニア・PM 2025.04–現在 / OrdiSveti LLC（ジョージア）（代表） 2025.08–現在"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img src="assets/timeline-light.svg" width="100%" alt="Timeline — メガバンク系SIer（システムエンジニア（正社員）） 2019.04–2022.06 / フリーランス（ジョージア拠点） 2022.07–2023.08 / 合同会社KIKKAKE（共同代表（2025.05法人化）） 2023.02–2026.01 / フリーランス（日本拠点） 2023.08–現在 / OrdiSveti LLC（ジョージア）（代表） 2025.08–現在"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" width="100%" alt="Skills — 言語: Python, TypeScript, SQL, C# / VB.NET（前職） / フレームワーク: FastAPI, Next.js, React, React Native (Expo) / クラウド・DB: Google Cloud (Cloud Run・Firestore), AWS, Supabase (PostgreSQL), Vercel / 生成AI: OpenAI API, RAG, プロンプト設計 / AI駆動開発: Claude Code, Cursor / 連携・自動化: LINE Messaging API, Slack API, GAS, n8n, Make, UiPath / デザイン: Figma / 語学: 英語（海外拠点・ベンダーとの業務調整） / 資格: 基本情報技術者（2019）, AWS認定 ソリューションアーキテクト – アソシエイト（2021）, AWS認定 デベロッパー – アソシエイト（2021）"></picture>
 
-<details>
-<summary><b>職務経歴の詳細</b></summary>
+## 職務経歴の詳細
 
 ### ソフトウェアエンジニア・PM（2025.04–現在）
 
@@ -82,7 +81,6 @@
 - **公的機関のシステム開発（2020.09–2021.11）** — COBOLで書かれた旧システムを読み解き、現新比較で新しいシステムへ移しました。詳しい人を招いた勉強会を自分から開き、チームの誰もが扱える状態にしました
 - **法人向け送金サービスの開発（2019.08–2020.12）** — 基本設計から運用・保守まで全工程を担当し、第1期から第3期までの開発を遅れなく進めました。AWSでシステム基盤を作り、障害を自動で検知して知らせる仕組みを組み込んで、運用コストを年間1,350ドル減らしました
 
-</details>
 
 <details>
 <summary><b>English</b></summary>
